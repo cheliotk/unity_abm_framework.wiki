@@ -31,7 +31,7 @@ For example, for two Steppers `Stepper_1` and `Stepper_2` with priority values o
 
 <a name="stepperQueue" href="#wiki-stepperQueue">#</a> StepperQueueOrder **stepperQueue**
 
-A more abstract representation of stepper execution order, is essentially a substitute of [priority](#priority) (i.e. any one of the two may be defined by the user when a `Stepper` is created, and ABMU will automatically initialize the other as well). `StepperQueueOrder` is an `enum` with 3 values:
+A more abstract representation of stepper execution order, is essentially a substitute of [priority](#priority) (i.e. any one of the two may be defined by the user when a `Stepper` is created, and ABMU will automatically initialize the other as well). `StepperQueueOrder` type is an `enum` with 3 values:
 
 ```
 enum StepperQueueOrder
@@ -42,7 +42,8 @@ enum StepperQueueOrder
 }
 ```
 
-These map to [priority](#priority) values as per the following table:
+These values map to [priority](#priority) values as per the following table:
+
 | **stepperQueue** | **priority** |
 | --- | --- |
 | EARLY | [ 0 - 333) |
