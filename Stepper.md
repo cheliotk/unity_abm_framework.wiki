@@ -29,6 +29,8 @@ The priority value for this stepper. Priority has a *soft* value range of [0-100
 
 For example, for two Steppers `Stepper_1` and `Stepper_2` with priority values of 100 and 200 respectively, `Stepper_1` will execute first every frame.
 
+Values outside the [0-1000] range can be used safely, however this range is set to correspond nicely to [stepperQueue](#stepperQueue) values as well. (See below) 
+
 <a name="stepperQueue" href="#wiki-stepperQueue">#</a> StepperQueueOrder **stepperQueue**
 
 A more abstract representation of stepper execution order, is essentially a substitute of [priority](#priority) (i.e. any one of the two may be defined by the user when a `Stepper` is created, and ABMU will automatically initialize the other as well). `StepperQueueOrder` type is an `enum` with 3 values:
@@ -46,6 +48,6 @@ These values map to [priority](#priority) values as per the following table:
 
 | **stepperQueue** | **priority** |
 | --- | --- |
-| EARLY | [ 0 - 333) |
-| NORMAL | [ 333 - 666) |
-| LATE | [ 666 - 1000) |
+| EARLY | [ 0 - 333 ) |
+| NORMAL | [ 333 - 666 ) |
+| LATE | [ 666 - 1000 ) |
