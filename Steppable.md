@@ -13,4 +13,4 @@ List of all steppers on this steppable
                             int _**stepValue**,
                             int **_priorityValue )**
 
-Creates a [Stepper](#Stepper.md) with the provided parameters.
+Creates a [[Stepper|Stepper]] with the provided parameters.
