@@ -1,5 +1,5 @@
 # Summary
-The `Steppable` class is a base class for any classes that want to implement steppers (e.g. agents). It provides methods for managing, creating, and destroying steppers.
+The `Steppable` class is a base class for any classes (e.g. agents) that want to implement steppers. It provides methods for managing, creating, and destroying steppers.
 
 # Parameters
 
