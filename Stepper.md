@@ -21,7 +21,7 @@ Steper name. It is the same as the delegate method name.
 
 <a name="p_owner" href="#wiki-p_owner">#</a> Steppable **owner**
 
-The Steppable this stepper belongs to, i.e. the class that created this stepper. The stepper owner contains the actual method that is called when [funcToCall](#p_funcToCall) is called.
+The [Steppable|Steppable] this stepper belongs to, i.e. the class that created this stepper. The stepper owner contains the actual method that is called when [funcToCall](#p_funcToCall) is called.
 
 <a name="p_priority" href="#wiki-p_priority">#</a> int **priority**
 
