@@ -13,7 +13,7 @@ The step frequency for this stepper, defines how often this stepper is executed 
 
 <a name="startFrame" href="#wiki-startFrame">#</a> int **startFrame**
 
-Frame at which the stepper should be registered and added to the `Scheduler` for consequent execution. To be used when a stepper needs to start execution at a later frame. (default = 0 means stepper is registered and added during the frame it was created).
+Frame at which the stepper should be registered and added to the `Scheduler` for subsequent execution. To be used when a stepper needs to start execution at a later frame. (default = 0 means stepper is registered and added during the frame it was created).
 
 <a name="name" href="#wiki-name">#</a> string **name**
 
