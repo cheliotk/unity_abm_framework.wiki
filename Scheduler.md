@@ -19,7 +19,7 @@ Structure by level and index type:
 
 <a name="p_steppersEveryTick" href="#wiki-p_steppersEveryTick">#</a> Dictionary\<Stepper.StepperQueueOrder, Dictionary\<int, List\<Stepper\>\>\> **steppersEveryTick**
 
-Dictionary structure for the scheduler queue for steppers running every tick. Contains all steppers currently registered in the simulation that have a step = 1, i.e. run **every frame**. This Dict is complementary to the [steppers](p_steppersDict) Dict.
+Dictionary structure for the scheduler queue for steppers running every tick. Contains all steppers currently registered in the simulation that have a step = 1, i.e. run **every frame**. This Dict is complementary to the [steppers](p_steppers) Dict.
 
 Structure by level and index type:
 
