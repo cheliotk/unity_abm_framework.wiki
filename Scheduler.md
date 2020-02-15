@@ -27,7 +27,7 @@ Structure by level and index type:
 | --- | --- | --- | --- |
 | 0 | enum StepperQueueOrder | StepperQueueOrder value (EARLY, NORMAL, LATE) | Dictionary |
 | 1 | int | stepper priority value (0-1000) | List |
-| 3 | int | Index of list of steppers at this step (in random order) | Stepper |
+| 2 | int | Index of list of steppers at this step (in random order) | Stepper |
 
 <a name="p_steppersCreatedThisFrame" href="#wiki-p_steppersCreatedThisFrame">#</a> List<Stepper> **steppersCreatedThisFrame**
 
