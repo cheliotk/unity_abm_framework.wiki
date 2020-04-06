@@ -12,6 +12,7 @@ ABMU is extendable, and can be coupled with other Unity libraries and assets.
 
 Behind-the-scenes, ABMU implements a scheduling system to handle the execution of agent behaviours at the correct time, simplifying the timestep implementation process and allowing modellers to focus on the agent and model behaviour.
 
-# Tutorial
+# Tutorials
 
-For an introductory tutorial on how to implement ABMU in Unity, see the [[Using ABMU|Using-ABMU]] page.
+1. For an introductory tutorial on how to implement ABMU in Unity, see the [[Using ABMU|Using-ABMU]] page.
+2. For a tutorial on how to work with Unity's NavMesh pathfinding system within **ABMU** see the [[Using Unity NavMesh|Using-Unity-NavMesh]]
