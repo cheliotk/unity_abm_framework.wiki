@@ -15,4 +15,4 @@ Behind-the-scenes, ABMU implements a scheduling system to handle the execution o
 # Tutorials
 
 1. For an introductory tutorial on how to implement ABMU in Unity, see the [[Using ABMU|Using-ABMU]] page.
-2. For a tutorial on how to work with Unity's NavMesh pathfinding system within **ABMU** see the [[Using Unity NavMesh|Using-Unity-NavMesh]]
+2. For a tutorial on how to work with Unity's NavMesh pathfinding system within **ABMU** see the [[Using Unity NavMesh|Using-Unity-NavMesh]] page.
