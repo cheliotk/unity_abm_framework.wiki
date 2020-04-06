@@ -1,5 +1,5 @@
 # Summary
-The `Steppable` class is a base class for any classes (e.g. agents) that want to implement steppers. It provides methods for managing, creating, and destroying steppers.
+The `Steppable` class is a base class for any classes (e.g. agents) that implement Steppers. It provides methods for managing, creating, and destroying steppers.
 
 # Parameters
 
@@ -11,7 +11,7 @@ List of all steppers currently on this steppable.
 
 <a name="m_CreateStepper" href="#wiki-m_CreateStepper">#</a> public void **CreateStepper(** ABMU.Utilities.Del **callback )**
 
-Creates a [[Stepper|Stepper]] from the provided `callback` method. Additional optional parameters that may be provided (default values in parentheses when no value is provided):
+Creates a [Stepper|Stepper] from the provided `callback` method. Additional optional parameters that may be provided (default values in parentheses when no value is provided):
 * int **_stepValue** (default: 1)
 * int **_priorityValue** (default: 500) OR StepperQueueOrder **_stepperQueuePrompt** (default: NORMAL)
 * int **_delayStartByFrames** (default: 0)
