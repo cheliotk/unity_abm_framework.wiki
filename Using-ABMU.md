@@ -12,7 +12,7 @@ A simulation in ABMU is contained within a Unity scene, and requires 3 elements:
 2. An **Agent** prefab object
 3. A **Scheduler** object
 
-ABMU provides two abstract classes for implementing the first two, the `AbstractController` and the `AbstractAgent` class. The `Scheduler` object is created automatically by the controller when the simulation is started.
+ABMU provides two abstract classes for implementing the first two, the [[AbstractController|AbstractController]] and the [[AbstractAgent|AbstractAgent]] class. The [[Scheduler|Scheduler]] object is created automatically by the controller when the simulation is started.
 
 # Creating the simulation core elements
 
